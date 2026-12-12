@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "metrics": [
+    {
+      "id": "ctr",
+      "name": "Click-through rate",
+      "formula": "clicks / impressions * 100",
+      "unit": "percent",
+      "meaning": "Share of people who saw the ad and clicked it.",
+      "example": { "inputs": { "clicks": 50, "impressions": 2000 }, "result": 2.5 }
+    },
+    {
+      "id": "cpc",
+      "name": "Cost per click",
+      "formula": "spend / clicks",
+      "unit": "currency",
+      "meaning": "What each click costs.",
+      "example": { "inputs": { "spend": 500, "clicks": 50 }, "result": 10 }
+    },
+    {
+      "id": "cpm",
+      "name": "Cost per 1,000 impressions",
+      "formula": "spend / impressions * 1000",
+      "unit": "currency",
+      "meaning": "What 1,000 ad views cost.",
+      "example": { "inputs": { "spend": 500, "impressions": 2000 }, "result": 250 }
+    },
+    {
+      "id": "conversion_rate",
+      "name": "Conversion rate",
+      "formula": "conversions / clicks * 100",
+      "unit": "percent",
+      "meaning": "Share of clicks that became a purchase.",
+      "example": { "inputs": { "conversions": 5, "clicks": 50 }, "result": 10 }
+    },
+    {
+      "id": "cpa",
+      "name": "Cost per acquisition",
+      "formula": "spend / conversions",
+      "unit": "currency",
+      "meaning": "What each purchase costs.",
+      "example": { "inputs": { "spend": 500, "conversions": 5 }, "result": 100 }
+    },
+    {
+      "id": "roas",
+      "name": "Return on ad spend",
+      "formula": "revenue / spend",
+      "unit": "multiple",
+      "meaning": "Sales earned for every 1 spent on ads.",
+      "example": { "inputs": { "revenue": 2000, "spend": 500 }, "result": 4 }
+    },
+    {
+      "id": "break_even_roas",
+      "name": "Break-even ROAS",
+      "formula": "100 / profit_margin_percent",
+      "unit": "multiple",
+      "meaning": "The ROAS needed to cover product cost and ad spend.",
+      "example": { "inputs": { "profit_margin_percent": 30 }, "result": 3.33 }
+    },
+    {
+      "id": "profit_after_ads",
+      "name": "Profit after ads",
+      "formula": "revenue * profit_margin_percent / 100 - spend",
+      "unit": "currency",
+      "meaning": "What you keep after product cost and ad spend.",
+      "example": { "inputs": { "revenue": 2000, "profit_margin_percent": 30, "spend": 500 }, "result": 100 }
+    }
+  ]
+}
